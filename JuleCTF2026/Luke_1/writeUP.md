@@ -25,7 +25,7 @@ Jeg brukte Script Override i Firefox (Debugger, høyreklikk på fila og *Add scr
 Koden viser at brannmuren forsvinner når bryterne står i riktig fargekombinasjon (`red`/`green`/`blue`). Den riktige kombinasjonen var `blue,red,green`.
 
 ### 4. Pepperkakene
-Telleren lagres i cookien `pepperkaker` som ID-er skilt med punktum. Når det er 100 av dem, får man den siste delen.
+Telleren lagres i cookien `pepperkaker` som ID-er skilt med punktum. Når det er 100 av dem, får man den siste delen. Endte med å endre til at antallet man trengte var 0 pepperkaker.
 
 ### 5. Secret-banen
 Spillet velger bane ut fra URL-parameteren `level`, og i koden finnes en bane som heter `secret`. Den nås med `?level=secret`. Der står den fjerde flaggstanga.
@@ -36,4 +36,4 @@ JUL{velkommen_til_julectf_2026_ha_det_moro_og_lykke_til_med_alle_oppgavene}
 ```
 
 ## Lærdom
-All spill-logikken kjører i nettleseren. Fysikk, cookies og baner kan derfor leses og endres av spilleren.****
+All spill-logikken kjører i nettleseren. Fysikk, cookies og baner kan derfor leses og endres av spilleren.
