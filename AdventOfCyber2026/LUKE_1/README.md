@@ -1,1 +1,13 @@
+- ## Steg 1
+- Hvem har tilgang: Sjekket hvilke brukere som hadde admin tilgang
+- ## Steg 2
+- Sjekket hvem som var inne på systemet mellom 30/11, 18:00 og 01/12, 08:00
+- ## Steg 3
+- Eliminerte mulige folk som kunne ha utført handlingen
+- ## Steg 4
+- Stengte de som kunne ha forårsaket skaden ute fra systemet
 
+- ### Besvarte spørsmålene
+- Hvem er månedens ansatt? Vihari
+- Hvem er den nye internen? Buzz
+- **Flagget:** THM{b3tt1_d4ngs_l0ck3d_0ut}
